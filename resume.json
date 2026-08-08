@@ -1,0 +1,101 @@
+{
+  "name": "Ganesan M",
+  "shortName": "GM",
+  "title": "Digital Marketing & Ad Technology",
+  "summary": "I build advertising platforms, campaign management systems, API integrations and automation products across Meta, Google and TikTok.",
+  "about": [
+    "I work at the intersection of digital marketing and software engineering, turning campaign-management requirements into reliable products and workflows.",
+    "My work spans advertising APIs, campaign creation and management, performance data, automation, React interfaces, Node.js services, Python systems, MongoDB and cloud infrastructure."
+  ],
+  "email": "your-email@example.com",
+  "linkedin": "https://www.linkedin.com/in/your-profile/",
+  "github": "https://github.com/your-username",
+  "fallbackImage": "https://placehold.co/1200x675/151822/a9ff68?text=Project+Image",
+  "skills": [
+    {"category":"Advertising","name":"Meta Ads API"},
+    {"category":"Advertising","name":"Google Ads API"},
+    {"category":"Advertising","name":"TikTok Ads API"},
+    {"category":"Frontend","name":"React / JavaScript"},
+    {"category":"Backend","name":"Node.js / Express"},
+    {"category":"Language","name":"TypeScript"},
+    {"category":"Language","name":"Python"},
+    {"category":"Data","name":"MongoDB / Mongoose"},
+    {"category":"Automation","name":"Airflow"},
+    {"category":"Cloud","name":"Google Cloud"},
+    {"category":"DevOps","name":"Git / GitHub"},
+    {"category":"AI","name":"Reinforcement Learning"}
+  ],
+  "experience": [
+    {
+      "period":"Present",
+      "role":"Digital Marketing & Ad Technology",
+      "company":"Advertising / SaaS Platform",
+      "description":"Working across campaign management, advertising APIs, performance analytics, automation and product development. Building integrations and workflows for Meta, Google and TikTok advertising."
+    },
+    {
+      "period":"Recent",
+      "role":"Ad Platform Engineering",
+      "company":"Otis / Agency Platform",
+      "description":"Developed and maintained campaign-management features, preview flows, API integrations, white-label experiences and operational tooling across frontend and backend services."
+    },
+    {
+      "period":"Recent",
+      "role":"AI & Budget Optimization",
+      "company":"Budget Recommendation Systems",
+      "description":"Worked on reinforcement-learning based budget allocation and recommendation workflows using Python, PyTorch, Gymnasium and campaign performance features."
+    }
+  ],
+  "projects": [
+    {
+      "name":"Otis AI",
+      "description":"Advertising platform for campaign management, performance analysis, creative workflows and automation.",
+      "image":"https://raw.githubusercontent.com/your-username/resume-assets/main/otis-ai.png",
+      "url":"https://github.com/your-username/otis-ai",
+      "tags":["React","Node.js","Ads APIs","Automation"]
+    },
+    {
+      "name":"Budget Recommendation Agent",
+      "description":"RL-based advertising budget allocation system using campaign performance, temporal context and platform constraints.",
+      "image":"https://raw.githubusercontent.com/your-username/resume-assets/main/budget-agent.png",
+      "url":"https://github.com/your-username/otis-budget-rl-agent",
+      "tags":["Python","PyTorch","RL","DQN"]
+    },
+    {
+      "name":"Advertising API Integrations",
+      "description":"Campaign, ad set, creative and performance integrations across major advertising platforms.",
+      "image":"https://raw.githubusercontent.com/your-username/resume-assets/main/ad-apis.png",
+      "url":"https://github.com/your-username",
+      "tags":["Meta","Google","TikTok","REST API"]
+    },
+    {
+      "name":"Campaign Preview System",
+      "description":"Preview and recovery workflow for campaign creatives and advertising assets with frontend and backend API handling.",
+      "image":"https://raw.githubusercontent.com/your-username/resume-assets/main/campaign-preview.png",
+      "url":"https://github.com/your-username",
+      "tags":["React","Express","API","UI"]
+    }
+  ],
+  "githubRepos": [
+    {
+      "name":"otis-budget-rl-agent",
+      "description":"Budget recommendation and allocation experiments for advertising campaigns.",
+      "language":"Python",
+      "focus":"Reinforcement Learning",
+      "url":"https://github.com/your-username/otis-budget-rl-agent"
+    },
+    {
+      "name":"otis-ai",
+      "description":"Advertising platform and campaign-management related development.",
+      "language":"TypeScript",
+      "focus":"Ad Technology",
+      "url":"https://github.com/your-username/otis-ai"
+    },
+    {
+      "name":"ad-api-integrations",
+      "description":"Examples and services for working with advertising platform APIs.",
+      "language":"Node.js",
+      "focus":"Marketing APIs",
+      "url":"https://github.com/your-username/ad-api-integrations"
+    }
+  ]
+}
